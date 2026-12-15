@@ -105,3 +105,6 @@ html svg [fill="#C96E89"]{fill:rgb(var(--kad))}
 html svg [stroke="#C96E89"]{stroke:rgb(var(--kad))}
 html[data-accent=plum] .bg-\[\#FFF0EC\],html[data-accent=sage] .bg-\[\#FFF0EC\],html[data-accent=ocean] .bg-\[\#FFF0EC\],html[data-accent=amber] .bg-\[\#FFF0EC\]{background-color:rgb(var(--kt))}
 html.dark[data-accent=plum] .bg-\[\#FFF0EC\],html.dark[data-accent=sage] .bg-\[\#FFF0EC\],html.dark[data-accent=ocean] .bg-\[\#FFF0EC\],html.dark[data-accent=amber] .bg-\[\#FFF0EC\]{background-color:rgb(var(--ktd))}
+
+.krive-avatar{display:grid;place-items:center;width:36px;height:36px;border-radius:9999px;overflow:hidden;border:2px solid rgba(255,255,255,.7);background:rgb(var(--kad));color:#fff;font-size:14px;font-weight:700;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.krive-avatar:active{transform:scale(.94)}
