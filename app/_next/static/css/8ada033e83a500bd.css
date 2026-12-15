@@ -92,3 +92,16 @@ html.amoled{--background:0 0% 0%;--card:340 6% 7%;--popover:340 6% 7%;--secondar
 .krive-swatch{width:36px;height:36px;border-radius:9999px;display:flex;align-items:center;justify-content:center;border:2px solid transparent;transition:transform .15s}
 .krive-swatch:active{transform:scale(.9)}
 .krive-swatch.is-on{box-shadow:0 0 0 2px hsl(var(--background)),0 0 0 4px currentColor;color:inherit}
+/* accent-aware icons */
+html[data-accent=plum]{--g1a:#8E5AA8;--g1b:#C3A0D6;--g2a:#B48CC9;--g2b:#E3D0EE;--kt:244 236 249;--ktd:50 38 58}
+html[data-accent=sage]{--g1a:#3E7C56;--g1b:#8CC3A0;--g2a:#6FAE88;--g2b:#CBE6D5;--kt:233 245 238;--ktd:34 48 40}
+html[data-accent=ocean]{--g1a:#3E82BE;--g1b:#8CBCE6;--g2a:#6FA6D8;--g2b:#CFE3F5;--kt:232 242 251;--ktd:32 42 54}
+html[data-accent=amber]{--g1a:#B27018;--g1b:#F0C378;--g2a:#D9A042;--g2b:#F8E2B5;--kt:253 243 224;--ktd:58 46 28}
+html[data-accent=plum] #krive-g1 stop:nth-child(1),html[data-accent=sage] #krive-g1 stop:nth-child(1),html[data-accent=ocean] #krive-g1 stop:nth-child(1),html[data-accent=amber] #krive-g1 stop:nth-child(1){stop-color:var(--g1a)}
+html[data-accent=plum] #krive-g1 stop:nth-child(2),html[data-accent=sage] #krive-g1 stop:nth-child(2),html[data-accent=ocean] #krive-g1 stop:nth-child(2),html[data-accent=amber] #krive-g1 stop:nth-child(2){stop-color:var(--g1b)}
+html[data-accent=plum] #krive-g2 stop:nth-child(1),html[data-accent=sage] #krive-g2 stop:nth-child(1),html[data-accent=ocean] #krive-g2 stop:nth-child(1),html[data-accent=amber] #krive-g2 stop:nth-child(1){stop-color:var(--g2a)}
+html[data-accent=plum] #krive-g2 stop:nth-child(2),html[data-accent=sage] #krive-g2 stop:nth-child(2),html[data-accent=ocean] #krive-g2 stop:nth-child(2),html[data-accent=amber] #krive-g2 stop:nth-child(2){stop-color:var(--g2b)}
+html svg [fill="#C96E89"]{fill:rgb(var(--kad))}
+html svg [stroke="#C96E89"]{stroke:rgb(var(--kad))}
+html[data-accent=plum] .bg-\[\#FFF0EC\],html[data-accent=sage] .bg-\[\#FFF0EC\],html[data-accent=ocean] .bg-\[\#FFF0EC\],html[data-accent=amber] .bg-\[\#FFF0EC\]{background-color:rgb(var(--kt))}
+html.dark[data-accent=plum] .bg-\[\#FFF0EC\],html.dark[data-accent=sage] .bg-\[\#FFF0EC\],html.dark[data-accent=ocean] .bg-\[\#FFF0EC\],html.dark[data-accent=amber] .bg-\[\#FFF0EC\]{background-color:rgb(var(--ktd))}
