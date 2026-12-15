@@ -22,3 +22,15 @@ nav a[aria-current=page]::before{content:"";position:absolute;top:-.5rem;left:50
 nav a[aria-current=page] svg{animation:krive-pop .4s ease-out}
 .h-1\.5.overflow-hidden>div{animation:krive-grow .7s cubic-bezier(.22,1,.36,1)}
 }
+
+@media (min-width:768px){
+[class*="max-w-[520px]"]{max-width:720px}
+main ul.grid.grid-cols-2{grid-template-columns:repeat(3,minmax(0,1fr))}
+main ul.space-y-2\.5.pb-4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.625rem}
+main ul.space-y-2\.5.pb-4>li{margin:0!important}
+}
+@media (min-width:1100px){
+[class*="max-w-[520px]"]{max-width:960px}
+main ul.grid.grid-cols-2{grid-template-columns:repeat(4,minmax(0,1fr))}
+main ul.space-y-2\.5.pb-4{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
