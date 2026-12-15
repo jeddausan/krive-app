@@ -3,7 +3,9 @@
 // Static assets: cache first. Food photos: cache first in their own cache.
 const CACHE = 'krives-v2'
 const IMG = 'krives-img-v1'
-const KEEP = [CACHE, IMG]
+const DIGEST = 'krive-digest-v1'
+const DKEY = '/krive-app/app/__digest.json'
+const KEEP = [CACHE, IMG, DIGEST]
 const BASE = '/krive-app/app/'
 const CORE = ['', 'food/search/', 'cravings/', 'meal-plans/', 'more/']
 
@@ -82,4 +84,46 @@ self.addEventListener('fetch', (e) => {
       return net.catch(() => Response.error())
     }
   })())
+})
+
+// ---- Weekly pregnancy digest notification (Periodic Background Sync, Android Chrome) ----
+const D_STAGES = [[1, 6, "The very beginning"], [7, 9, "Organs begin to form"], [10, 12, "Fingers, toes and kidneys"], [13, 15, "Hair, faces and strong bones"], [16, 19, "Hearing and first flutters"], [20, 23, "Sleep, wake and a waxy coat"], [24, 27, "Lungs are developing"], [28, 31, "Third trimester begins"], [32, 34, "Getting ready"], [35, 37, "Nearly there"], [38, 42, "Ready to meet you"]]
+const D_SIZES = {"4": ["poppy seed", "buto ng poppy"], "5": ["sesame seed", "linga"], "6": ["lentil", "lentehas"], "7": ["blueberry", "blueberry"], "8": ["raspberry", "raspberry"], "9": ["grape", "ubas"], "10": ["calamansi", "calamansi"], "11": ["fig", "igos"], "12": ["lime", "dayap"], "13": ["peach", "peach"], "14": ["lemon", "lemon"], "15": ["apple", "mansanas"], "16": ["avocado", "abokado"], "17": ["pear", "peras"], "18": ["sweet potato", "kamote"], "19": ["mango", "mangga"], "20": ["banana", "saging"], "21": ["carrot", "karot"], "22": ["papaya", "papaya"], "23": ["grapefruit", "suha"], "24": ["ear of corn", "mais"], "25": ["cauliflower", "cauliflower"], "26": ["head of lettuce", "letsugas"], "27": ["broccoli", "broccoli"], "28": ["eggplant", "talong"], "29": ["butternut squash", "kalabasa"], "30": ["cabbage", "repolyo"], "31": ["coconut", "buko"], "32": ["jicama", "singkamas"], "33": ["pineapple", "pinya"], "34": ["cantaloupe", "melon"], "35": ["honeydew melon", "honeydew"], "36": ["large papaya", "malaking papaya"], "37": ["winter melon", "kundol"], "38": ["leek bundle", "leeks"], "39": ["small pumpkin", "maliit na kalabasa"], "40": ["watermelon", "pakwan"]}
+
+async function digestCheck() {
+  try {
+    if (self.Notification && Notification.permission !== 'granted') return
+    const cache = await caches.open(DIGEST)
+    const hit = await cache.match(DKEY)
+    if (!hit) return
+    const d = await hit.json()
+    if (!d || !d.on || !d.lmp) return
+    const days = Math.floor((Date.now() - new Date(d.lmp).getTime()) / 864e5)
+    if (!(days >= 0)) return
+    const week = Math.min(42, Math.floor(days / 7))
+    if (week < 4 || d.notified === week) return
+    const done = () => { d.notified = week; return cache.put(DKEY, new Response(JSON.stringify(d), { headers: { 'content-type': 'application/json' } })) }
+    if (Number(d.seen) === week) { await done(); return } // already read this week's digest in the app
+    const st = D_STAGES.find((s) => week >= s[0] && week <= s[1])
+    const sz = D_SIZES[Math.min(40, week)]
+    const size = sz ? (d.fil ? sz[1] : sz[0]) : ''
+    const body = (st ? st[2] + '. ' : '') + (size ? (d.fil ? 'Kasinglaki ng ' + size + '. ' : 'Baby is about the size of ' + (/^[aeiou]/i.test(size) ? 'an ' : 'a ') + size + '. ') : '') + 'Tap to read this week\u2019s tips.'
+    await self.registration.showNotification('KRIV\u00c9 \u00b7 ' + (d.fil ? 'Linggo ' : 'Week ') + week + ' digest', {
+      body, tag: 'krive-digest', icon: BASE + 'logo-mark.png', badge: BASE + 'logo-mark.png', data: { url: BASE },
+    })
+    await done() // only mark the week as notified once the notification was actually shown
+  } catch (e) { /* ignore */ }
+}
+
+self.addEventListener('periodicsync', (e) => {
+  if (e.tag === 'krive-digest') e.waitUntil(digestCheck())
+})
+
+self.addEventListener('notificationclick', (e) => {
+  e.notification.close()
+  const url = (e.notification.data && e.notification.data.url) || BASE
+  e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((list) => {
+    for (const c of list) { if (c.url.indexOf(BASE) !== -1 && 'focus' in c) return c.focus() }
+    return self.clients.openWindow(url)
+  }))
 })
