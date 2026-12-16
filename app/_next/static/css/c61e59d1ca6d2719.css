@@ -54,11 +54,11 @@ nav[aria-label=Primary] a[aria-current=page]::before{content:none!important}
 main.pb-24{padding-bottom:calc(7.25rem + env(safe-area-inset-bottom,0px))}
 
 /* accent colours */
-html{--ka:233 161 178;--kad:201 110 137;--kal:238 147 173;--kp:340 56% 59%}
+html{--ka:233 161 178;--kad:171 94 117;--kal:238 147 173;--kp:340 56% 53%}
 html[data-accent=plum]{--ka:196 160 214;--kad:142 90 168;--kal:200 160 224;--kp:285 30% 52%}
 html[data-accent=sage]{--ka:150 200 170;--kad:62 124 86;--kal:140 205 165;--kp:143 33% 36%}
-html[data-accent=ocean]{--ka:140 190 230;--kad:62 130 190;--kal:130 190 240;--kp:207 50% 51%}
-html[data-accent=amber]{--ka:240 195 120;--kad:178 112 24;--kal:245 190 110;--kp:35 76% 40%}
+html[data-accent=ocean]{--ka:140 190 230;--kad:58 122 178;--kal:130 190 240;--kp:207 50% 46%}
+html[data-accent=amber]{--ka:240 195 120;--kad:166 104 24;--kal:245 190 110;--kp:35 76% 36%}
 html:root{--primary:var(--kp);--ring:var(--kp)}
 html .bg-brand-rose{background-color:rgb(var(--ka)/var(--tw-bg-opacity,1))}
 html .bg-brand-rose-dark{background-color:rgb(var(--kad)/var(--tw-bg-opacity,1))}
@@ -108,3 +108,15 @@ html.dark[data-accent=plum] .bg-\[\#FFF0EC\],html.dark[data-accent=sage] .bg-\[\
 
 .krive-avatar{display:grid;place-items:center;width:36px;height:36px;border-radius:9999px;overflow:hidden;border:2px solid rgba(255,255,255,.7);background:rgb(var(--kad));color:#fff;font-size:14px;font-weight:700;box-shadow:0 2px 8px rgba(0,0,0,.25)}
 .krive-avatar:active{transform:scale(.94)}
+
+/* contrast fixes (WCAG AA) */
+:root:not(.dark) .text-brand-safe{color:rgb(59 117 88/var(--tw-text-opacity,1))}
+:root:not(.dark) .text-brand-avoid{color:rgb(164 80 80/var(--tw-text-opacity,1))}
+:root:not(.dark) .text-brand-info{color:rgb(75 109 142/var(--tw-text-opacity,1))}
+:root:not(.dark) .text-\[\#9a6f12\]{color:rgb(142 99 18/var(--tw-text-opacity,1))}
+:root:not(.dark) input::placeholder,:root:not(.dark) textarea::placeholder{color:#6b7280}
+.from-brand-rose.text-white{--tw-gradient-from:rgb(var(--kad)) var(--tw-gradient-from-position);--tw-gradient-to:color-mix(in srgb,rgb(var(--kad)) 78%,#000) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}
+
+.bg-brand-rose-dark .text-white\/80,.bg-brand-rose-dark .text-white\/85,.bg-brand-rose-dark .text-white\/90,.from-brand-rose .text-white\/80,.from-brand-rose .text-white\/85,.from-brand-rose .text-white\/90,.bg-primary .text-white\/80,.bg-primary .text-white\/90{color:#fff}
+.from-brand-rose .bg-white\/20,.from-brand-rose .bg-white\/15,.from-brand-rose .bg-white\/25{background-color:rgba(0,0,0,.16)}
+.bg-brand-rose-dark .opacity-80,.bg-primary .opacity-80{opacity:1}
