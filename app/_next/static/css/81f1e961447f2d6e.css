@@ -139,3 +139,10 @@ input.flex-1,select.flex-1,textarea.flex-1{min-width:0}
 .grid>*{min-width:0}
 input[type=date],input[type=time],input[type=datetime-local]{min-width:0;max-width:100%;text-align:left}
 input[type=date]::-webkit-date-and-time-value,input[type=time]::-webkit-date-and-time-value{text-align:left;min-height:1.25em}
+
+/* appointments: date line and badge wrap cleanly instead of dangling */
+.krive-meta{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem .5rem}
+/* iPhone Safari ignores width on date/time inputs unless native styling is off */
+@supports (-webkit-touch-callout:none){
+input[type=date],input[type=time]{-webkit-appearance:none;appearance:none;display:block;width:100%;min-width:0;max-width:100%;box-sizing:border-box;line-height:1.25rem;text-align:left}
+}
