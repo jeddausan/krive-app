@@ -171,3 +171,13 @@ input:invalid:not(:placeholder-shown):not(:focus){animation:krive-nudge .3s ease
 
 [role=switch]{flex-shrink:0}
 .whitespace-nowrap{white-space:nowrap}.min-w-\[8\.75rem\]{min-width:8.75rem}.gap-x-2{column-gap:.5rem}.gap-y-1\.5{row-gap:.375rem}
+
+.krive-streak>summary{list-style:none;cursor:pointer}.krive-streak>summary::-webkit-details-marker{display:none}
+.krive-chip{display:inline-flex;height:2rem;align-items:center;justify-content:center;gap:.2rem;border-radius:9999px;border:1px solid rgb(128 128 128/.45);padding:0 .6rem;font-size:.75rem;font-weight:600;opacity:.65;white-space:nowrap}
+.krive-chip-on{opacity:1}
+.krive-dots{display:flex;gap:.25rem;margin-top:.375rem;padding-left:.25rem;width:0;overflow:visible}.krive-dots>span{flex-shrink:0}
+.krive-streak:not([open])>.krive-dots{display:none}
+@media (prefers-reduced-motion:no-preference){.krive-streak[open]>.krive-dots{animation:krive-drop2 .2s ease-out}@keyframes krive-drop2{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}}
+.krive-streak{align-self:flex-start}button[aria-pressed].h-8{align-self:flex-start}
+
+.gap-5{gap:1.25rem}.ml-1\.5{margin-left:.375rem}.mt-2\.5{margin-top:.625rem}.mx-3{margin-left:.75rem;margin-right:.75rem}.p-1\.5{padding:.375rem}.p-2\.5{padding:.625rem}.pt-2\.5{padding-top:.625rem}.w-1\/2{width:50%}.w-4\/5{width:80%}.w-8{width:2rem}
