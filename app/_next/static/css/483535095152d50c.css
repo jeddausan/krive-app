@@ -120,3 +120,8 @@ html.dark[data-accent=plum] .bg-\[\#FFF0EC\],html.dark[data-accent=sage] .bg-\[\
 .bg-brand-rose-dark .text-white\/80,.bg-brand-rose-dark .text-white\/85,.bg-brand-rose-dark .text-white\/90,.from-brand-rose .text-white\/80,.from-brand-rose .text-white\/85,.from-brand-rose .text-white\/90,.bg-primary .text-white\/80,.bg-primary .text-white\/90{color:#fff}
 .from-brand-rose .bg-white\/20,.from-brand-rose .bg-white\/15,.from-brand-rose .bg-white\/25{background-color:rgba(0,0,0,.16)}
 .bg-brand-rose-dark .opacity-80,.bg-primary .opacity-80{opacity:1}
+
+/* touch targets: grow the tappable area to 44px without changing the look */
+:where(a,button,[role=switch]){position:relative}
+:where(a,button,[role=switch])::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+button.absolute::after,a.absolute::after{width:100%}
