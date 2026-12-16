@@ -115,7 +115,7 @@ html.dark[data-accent=plum] .bg-\[\#FFF0EC\],html.dark[data-accent=sage] .bg-\[\
 :root:not(.dark) .text-brand-info{color:rgb(75 109 142/var(--tw-text-opacity,1))}
 :root:not(.dark) .text-\[\#9a6f12\]{color:rgb(142 99 18/var(--tw-text-opacity,1))}
 :root:not(.dark) input::placeholder,:root:not(.dark) textarea::placeholder{color:#6b7280}
-.from-brand-rose.text-white{--tw-gradient-from:rgb(var(--kad)) var(--tw-gradient-from-position);--tw-gradient-to:color-mix(in srgb,rgb(var(--kad)) 78%,#000) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}
+.from-brand-rose.text-white{--tw-gradient-from:rgb(var(--kad)) var(--tw-gradient-from-position);--tw-gradient-to:rgb(var(--kadd)) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}
 
 .bg-brand-rose-dark .text-white\/80,.bg-brand-rose-dark .text-white\/85,.bg-brand-rose-dark .text-white\/90,.from-brand-rose .text-white\/80,.from-brand-rose .text-white\/85,.from-brand-rose .text-white\/90,.bg-primary .text-white\/80,.bg-primary .text-white\/90{color:#fff}
 .from-brand-rose .bg-white\/20,.from-brand-rose .bg-white\/15,.from-brand-rose .bg-white\/25{background-color:rgba(0,0,0,.16)}
@@ -125,3 +125,8 @@ html.dark[data-accent=plum] .bg-\[\#FFF0EC\],html.dark[data-accent=sage] .bg-\[\
 :where(a,button,[role=switch]){position:relative}
 :where(a,button,[role=switch])::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
 button.absolute::after,a.absolute::after{width:100%}
+:root{--kadd:133 73 91}
+[data-accent=plum]{--kadd:111 70 131}
+[data-accent=sage]{--kadd:48 97 67}
+[data-accent=ocean]{--kadd:45 95 139}
+[data-accent=amber]{--kadd:129 81 19}
