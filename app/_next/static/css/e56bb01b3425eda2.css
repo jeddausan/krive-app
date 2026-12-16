@@ -181,3 +181,8 @@ input:invalid:not(:placeholder-shown):not(:focus){animation:krive-nudge .3s ease
 .krive-streak{align-self:flex-start}button[aria-pressed].h-8{align-self:flex-start}
 
 .gap-5{gap:1.25rem}.ml-1\.5{margin-left:.375rem}.mt-2\.5{margin-top:.625rem}.mx-3{margin-left:.75rem;margin-right:.75rem}.p-1\.5{padding:.375rem}.p-2\.5{padding:.625rem}.pt-2\.5{padding-top:.625rem}.w-1\/2{width:50%}.w-4\/5{width:80%}.w-8{width:2rem}
+
+nav[aria-label=Primary]>ul>li{flex:1 1 0;min-width:0}
+nav[aria-label=Primary]>ul>li>a{width:100%!important;min-width:0}
+nav[aria-label=Primary]>ul>li>a>span{white-space:nowrap}
+@media (max-width:340px){nav[aria-label=Primary]>ul>li>a>span{font-size:10px}}
