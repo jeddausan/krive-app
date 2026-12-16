@@ -186,3 +186,6 @@ nav[aria-label=Primary]>ul>li{flex:1 1 0;min-width:0}
 nav[aria-label=Primary]>ul>li>a{width:100%!important;min-width:0}
 nav[aria-label=Primary]>ul>li>a>span{white-space:nowrap}
 @media (max-width:340px){nav[aria-label=Primary]>ul>li>a>span{font-size:10px}}
+
+header .krive-avatar{border:1px solid rgb(128 128 128/.35);box-shadow:0 1px 4px rgba(0,0,0,.12);background:rgb(var(--kad))}
+.krive-avatar svg{opacity:.95}
