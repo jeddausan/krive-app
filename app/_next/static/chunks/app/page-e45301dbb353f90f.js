@@ -66,6 +66,10 @@ const S=(0,d.B)();const [sn,snS]=(0,i.useState)(()=>{try{return localStorage.get
 const m=Object.entries(S.members||{}).filter(([k,v])=>k!==S.deviceId&&!v.left&&"husband"===v.role&&v.note&&v.note.text&&v.note.id!==sn).sort((a,b)=>b[1].at.localeCompare(a[1].at))[0];
 if(!m)return null;
 return H("section",{className:"kp-note",role:"status"},H("p",{className:"kp-lab2"},"A note from "+(m[1].name||"your partner")),H("p",{className:"kp-note-t"},m[1].note.text),H("button",{type:"button",className:"kp-chip",onClick:()=>{try{localStorage.setItem("krive.notes.seen",m[1].note.id)}catch(_){}snS(m[1].note.id)}},"Thanks"))}
+const BPL=[["env","In the room"],["pain","Pain relief"],["after","Right after birth"],["feed","Feeding"],["baby","Baby care"]];
+function KBV(p){const H=(t,q,...c)=>(0,n.jsxs)(t,{...q,children:c});const pl=p.bp.plan||{};const L=x=>Array.isArray(x)?x.join(", "):x;
+const hd=[["Due date",pl.due],["Doctor or midwife",pl.doctor],["Hospital",pl.hosp],["Support person",pl.who]].filter(x=>x[1]);
+return H("section",{className:"kp-card bg-white"},H("div",{className:"kp-card-h"},H("h2",{className:"kp-card-t"},"Her birth plan")),H("ul",{className:"kp-list"},hd.map(([a,b])=>H("li",{className:"kp-row",key:a},H("span",{className:"kp-row-t"},b,H("span",{className:"kp-row-s"},a)))),BPL.map(([k,t])=>pl[k]&&pl[k].length?H("li",{className:"kp-row",key:k},H("span",{className:"kp-row-t"},L(pl[k]),H("span",{className:"kp-row-s"},t))):null),pl.notes?H("li",{className:"kp-row",key:"n"},H("span",{className:"kp-row-t"},pl.notes,H("span",{className:"kp-row-s"},"Her notes"))):null),H("p",{className:"kp-fine"},"Her wishes to talk through with her care team. Plans can change for safety. Not medical advice."))}
 function KP(){
 const H=(t,p,...c)=>(0,n.jsxs)(t,{...p,children:c});
 const ok=(0,h.U)();const S=(0,d.B)();
@@ -105,6 +109,7 @@ return H("div",{className:"kp-home"},
   card("To-do for you",more("/tasks","Open"),todo.length?H("ul",{className:"kp-list"},todo.slice(0,3).map(t=>H("li",{className:"kp-row",key:t.id},H("button",{type:"button",role:"checkbox","aria-checked":!!t.done,"aria-label":"Mark "+t.text+" as done",className:"kp-check",onClick:()=>S.toggleTodo(t.id)}),H("span",{className:"kp-row-t"},t.text)))):H("p",{className:"kp-empty"},"Nothing on the list. Add errands from the + button.")),
   card("Coming up",more("/appointments","All"),appts.length?H("ul",{className:"kp-list"},appts.map(a=>H("li",{className:"kp-row",key:a.id},H("span",{className:"kp-row-t"},a.title,H("span",{className:"kp-row-s"},fmt(a)+(a.place?" · "+a.place:"")))))):H("p",{className:"kp-empty"},"No visits coming up.")),
   (()=>{const tm=new Date();tm.setDate(tm.getDate()+1);const tms=tm.getFullYear()+"-"+String(tm.getMonth()+1).padStart(2,"0")+"-"+String(tm.getDate()).padStart(2,"0");const soon=S.appointments.filter(a=>!a.done&&(a.date===today||a.date===tms)).slice(0,2);return soon.length?H("section",{className:"kp-note",role:"status"},H("p",{className:"kp-lab2"},"Heads up"),soon.map(a=>H("p",{className:"kp-note-t",key:a.id},(a.date===today?"Today":"Tomorrow")+": "+a.title+(a.time?" at "+a.time:"")))):null})(),
+  hers&&hers[1].bp?(0,n.jsx)(KBV,{bp:hers[1].bp}):null,
   (0,n.jsx)(KX,{hers,week,appts}),
   day&&day.meds&&day.meds.length?card("Her medicines",null,KMeds(day.meds)):null,
   H("section",{className:"kp-tip"},H("p",{className:"kp-lab"},"How you can help this week"),H("p",{className:"kp-tip-t"},tip),H("p",{className:"kp-fine"},"General information, not medical advice.")),
