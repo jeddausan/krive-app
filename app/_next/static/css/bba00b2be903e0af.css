@@ -145,6 +145,7 @@ input[type=date]::-webkit-date-and-time-value,input[type=time]::-webkit-date-and
 /* iPhone Safari ignores width on date/time inputs unless native styling is off */
 @supports (-webkit-touch-callout:none){
 input[type=date],input[type=time]{-webkit-appearance:none;appearance:none;display:block;width:100%;min-width:0;max-width:100%;box-sizing:border-box;line-height:1.25rem;text-align:left}
+input[type=date].h-10,input[type=time].h-10{line-height:2.25rem}
 }
 
 /* more motion (all off with prefers-reduced-motion) */
@@ -167,3 +168,6 @@ button,a,input,textarea,select{transition-property:background-color,border-color
 [role=alert]{animation:krive-drop .32s cubic-bezier(.22,1,.36,1)}
 input:invalid:not(:placeholder-shown):not(:focus){animation:krive-nudge .3s ease-out}
 }
+
+[role=switch]{flex-shrink:0}
+.whitespace-nowrap{white-space:nowrap}.min-w-\[8\.75rem\]{min-width:8.75rem}.gap-x-2{column-gap:.5rem}.gap-y-1\.5{row-gap:.375rem}
