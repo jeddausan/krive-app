@@ -71,7 +71,8 @@ self.addEventListener('fetch', (e) => {
   // Pages and data: network first, but don't make the user wait more than 3s if we have a copy.
   e.respondWith((async () => {
     const cache = await caches.open(CACHE)
-    const net = fetch(req).then((res) => {
+    // no-cache = always revalidate with the server, so a new deploy shows up on the next visit (GitHub Pages sends max-age=600)
+    const net = fetch(req, { cache: 'no-cache' }).then((res) => {
       if (res.ok) cache.put(req, res.clone()).catch(() => {})
       return res
     })
