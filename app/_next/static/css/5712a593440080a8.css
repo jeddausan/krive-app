@@ -134,3 +134,8 @@ button.absolute::after,a.absolute::after{width:100%}
 /* narrow phones (360px): let flex inputs shrink so the Add button stays on screen; give the meal slot label room at 12px */
 input.flex-1,select.flex-1,textarea.flex-1{min-width:0}
 .w-16.shrink-0.uppercase{width:4.75rem}
+
+/* forms: date/time fields must not widen their grid column (iPhone Safari gives them a large intrinsic width) */
+.grid>*{min-width:0}
+input[type=date],input[type=time],input[type=datetime-local]{min-width:0;max-width:100%;text-align:left}
+input[type=date]::-webkit-date-and-time-value,input[type=time]::-webkit-date-and-time-value{text-align:left;min-height:1.25em}
