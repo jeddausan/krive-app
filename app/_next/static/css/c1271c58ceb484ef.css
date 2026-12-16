@@ -146,3 +146,24 @@ input[type=date]::-webkit-date-and-time-value,input[type=time]::-webkit-date-and
 @supports (-webkit-touch-callout:none){
 input[type=date],input[type=time]{-webkit-appearance:none;appearance:none;display:block;width:100%;min-width:0;max-width:100%;box-sizing:border-box;line-height:1.25rem;text-align:left}
 }
+
+/* more motion (all off with prefers-reduced-motion) */
+@keyframes krive-tick{0%{transform:scale(.3);opacity:0}60%{transform:scale(1.25);opacity:1}100%{transform:scale(1)}}
+@keyframes krive-check{from{stroke-dasharray:24;stroke-dashoffset:24}to{stroke-dasharray:24;stroke-dashoffset:0}}
+@keyframes krive-spin{from{transform:rotate(-90deg) scale(.6);opacity:0}to{transform:none;opacity:1}}
+@keyframes krive-drop{from{opacity:0;transform:translate(-50%,-14px)}to{opacity:1;transform:translate(-50%,0)}}
+@keyframes krive-press{0%{transform:scale(.94)}60%{transform:scale(1.04)}100%{transform:none}}
+@keyframes krive-nudge{0%,100%{transform:translateX(0)}30%{transform:translateX(-3px)}60%{transform:translateX(3px)}}
+@media (prefers-reduced-motion:no-preference){
+button,a,input,textarea,select{transition-property:background-color,border-color,color,box-shadow,opacity,transform;transition-duration:.18s;transition-timing-function:ease-out}
+[role=switch]{transition:background-color .22s ease-out}
+[role=switch] span{transition:transform .26s cubic-bezier(.22,1,.36,1),left .26s cubic-bezier(.22,1,.36,1),right .26s cubic-bezier(.22,1,.36,1)}
+[role=checkbox][aria-checked=true]{animation:krive-tick .38s cubic-bezier(.22,1,.36,1)}
+[role=checkbox][aria-checked=true] svg path{animation:krive-check .3s ease-out .08s backwards}
+[aria-pressed=true]{animation:krive-press .28s ease-out}
+.krive-fab svg{animation:krive-spin .28s cubic-bezier(.22,1,.36,1)}
+.krive-qa-item{animation:krive-rise .28s cubic-bezier(.22,1,.36,1) backwards}
+.krive-qa-item:nth-child(1){animation-delay:.15s}.krive-qa-item:nth-child(2){animation-delay:.12s}.krive-qa-item:nth-child(3){animation-delay:.09s}.krive-qa-item:nth-child(4){animation-delay:.06s}.krive-qa-item:nth-child(5){animation-delay:.03s}
+[role=alert]{animation:krive-drop .32s cubic-bezier(.22,1,.36,1)}
+input:invalid:not(:placeholder-shown):not(:focus){animation:krive-nudge .3s ease-out}
+}
