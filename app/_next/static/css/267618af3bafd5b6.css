@@ -130,3 +130,7 @@ button.absolute::after,a.absolute::after{width:100%}
 [data-accent=sage]{--kadd:48 97 67}
 [data-accent=ocean]{--kadd:45 95 139}
 [data-accent=amber]{--kadd:129 81 19}
+
+/* narrow phones (360px): let flex inputs shrink so the Add button stays on screen; give the meal slot label room at 12px */
+input.flex-1,select.flex-1,textarea.flex-1{min-width:0}
+.w-16.shrink-0.uppercase{width:4.75rem}
