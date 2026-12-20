@@ -1,0 +1,490 @@
+{
+  "_readme": "Edit freely; no code changes needed. Put each week's GLB next to this file as week-NN.glb, or set \"model\" to another file name or an https link. Add \"v\":\"2\" to a week to force phones to re-download a replaced file. Optional per week: \"camera\":{\"azimuth\":20,\"polar\":80,\"distanceScale\":1}. The text is general educational information and should be reviewed by a clinician before release.",
+  "version": 1,
+  "defaultCamera": {
+    "azimuth": 20,
+    "polar": 80
+  },
+  "weeks": [
+    {
+      "week": 1,
+      "model": "week-01.glb",
+      "stage": "Before conception",
+      "length": "—",
+      "weight": null,
+      "milestones": [
+        "Pregnancy weeks are counted from the first day of your last period.",
+        "Your body sheds the old uterine lining and starts preparing a new egg.",
+        "There is no embryo yet."
+      ]
+    },
+    {
+      "week": 2,
+      "model": "week-02.glb",
+      "stage": "Before conception",
+      "length": "—",
+      "weight": null,
+      "milestones": [
+        "An egg matures in the ovary and the womb lining thickens.",
+        "Ovulation usually happens around the end of this week or the start of the next.",
+        "There is no embryo yet."
+      ]
+    },
+    {
+      "week": 3,
+      "model": "week-03.glb",
+      "stage": "Fertilisation and early cell division",
+      "length": "about 0.1 to 0.2 mm",
+      "weight": null,
+      "milestones": [
+        "If an egg is fertilised it becomes a single cell, which divides again and again as it travels to the womb.",
+        "By the end of the week it is a tiny ball of cells.",
+        "It is far smaller than a grain of sand."
+      ]
+    },
+    {
+      "week": 4,
+      "model": "week-04.glb",
+      "stage": "Implantation",
+      "length": "about 1 mm",
+      "weight": null,
+      "milestones": [
+        "The ball of cells attaches to the womb lining (implantation).",
+        "The placenta and the amniotic sac begin to form.",
+        "A pregnancy test may turn positive around now."
+      ]
+    },
+    {
+      "week": 5,
+      "model": "week-05.glb",
+      "stage": "Embryonic period",
+      "length": "about 2 mm",
+      "weight": null,
+      "milestones": [
+        "The neural tube, which becomes the brain and spinal cord, forms.",
+        "The heart begins to develop and starts to beat.",
+        "Tiny buds that will become arms and legs appear."
+      ]
+    },
+    {
+      "week": 6,
+      "model": "week-06.glb",
+      "stage": "Embryonic period",
+      "length": "about 6 mm",
+      "weight": null,
+      "milestones": [
+        "A heartbeat can often be seen on an early ultrasound.",
+        "Arm and leg buds grow longer.",
+        "Eyes, ears and a mouth begin to take shape."
+      ]
+    },
+    {
+      "week": 7,
+      "model": "week-07.glb",
+      "stage": "Embryonic period",
+      "length": "1.3 cm",
+      "weight": "under 1 g",
+      "milestones": [
+        "The brain grows quickly and the head is large for the body.",
+        "Arms and legs lengthen and hands and feet look like small paddles.",
+        "The umbilical cord is forming."
+      ]
+    },
+    {
+      "week": 8,
+      "model": "week-08.glb",
+      "stage": "Embryonic period",
+      "length": "1.6 cm",
+      "weight": "1 g",
+      "milestones": [
+        "Fingers and toes begin to form.",
+        "Eyes, ears, nose and upper lip are developing.",
+        "The embryo starts making tiny movements, which you cannot feel yet."
+      ]
+    },
+    {
+      "week": 9,
+      "model": "week-09.glb",
+      "stage": "Embryonic period",
+      "length": "2.3 cm",
+      "weight": "2 g",
+      "milestones": [
+        "The heart has four chambers and keeps developing.",
+        "The tail-like end disappears and muscles start to form.",
+        "Elbows and toes are visible."
+      ]
+    },
+    {
+      "week": 10,
+      "model": "week-10.glb",
+      "stage": "Embryonic period",
+      "length": "3.1 cm",
+      "weight": "4 g",
+      "milestones": [
+        "The vital organs are formed and now keep growing and maturing.",
+        "Fingernails and tooth buds begin to develop.",
+        "At the end of this period the embryo is called a fetus."
+      ]
+    },
+    {
+      "week": 11,
+      "model": "week-11.glb",
+      "stage": "Early fetal period",
+      "length": "4.1 cm",
+      "weight": "7 g",
+      "milestones": [
+        "Fingers and toes separate.",
+        "Bones begin to harden and hair follicles form.",
+        "The baby stretches and moves, and the head is about half of its length."
+      ]
+    },
+    {
+      "week": 12,
+      "model": "week-12.glb",
+      "stage": "Early fetal period",
+      "length": "5.4 cm",
+      "weight": "14 g",
+      "milestones": [
+        "Reflexes begin: the baby can curl its fingers and open its mouth.",
+        "The kidneys start to make urine.",
+        "The face looks more and more like a baby’s."
+      ]
+    },
+    {
+      "week": 13,
+      "model": "week-13.glb",
+      "stage": "Late first trimester",
+      "length": "7.4 cm",
+      "weight": "23 g",
+      "milestones": [
+        "Vocal cords form and fingerprints begin to develop.",
+        "The intestines move into the belly.",
+        "The risk of miscarriage falls from here, and many people feel less sick."
+      ]
+    },
+    {
+      "week": 14,
+      "model": "week-14.glb",
+      "stage": "Second trimester",
+      "length": "8.7 cm",
+      "weight": "43 g",
+      "milestones": [
+        "The neck lengthens and the head sits more upright.",
+        "Facial muscles work, so the baby can squint and frown.",
+        "Fine downy hair (lanugo) begins to grow."
+      ]
+    },
+    {
+      "week": 15,
+      "model": "week-15.glb",
+      "stage": "Second trimester",
+      "length": "10.1 cm",
+      "weight": "70 g",
+      "milestones": [
+        "The skeleton keeps hardening.",
+        "The baby may sense light even though the eyelids are closed.",
+        "The legs have grown longer than the arms."
+      ]
+    },
+    {
+      "week": 16,
+      "model": "week-16.glb",
+      "stage": "Second trimester",
+      "length": "11.6 cm",
+      "weight": "100 g",
+      "milestones": [
+        "The eyes can move slowly.",
+        "Muscles and bones strengthen and the baby makes more movements.",
+        "Some people start to feel flutters from about now."
+      ]
+    },
+    {
+      "week": 17,
+      "model": "week-17.glb",
+      "stage": "Second trimester",
+      "length": "13 cm",
+      "weight": "140 g",
+      "milestones": [
+        "Fat begins to form under the skin.",
+        "The umbilical cord thickens.",
+        "The baby can move its joints."
+      ]
+    },
+    {
+      "week": 18,
+      "model": "week-18.glb",
+      "stage": "Second trimester",
+      "length": "14.2 cm",
+      "weight": "190 g",
+      "milestones": [
+        "Hearing is developing and the baby may react to loud sounds.",
+        "The baby may yawn and get hiccups.",
+        "Nerves are being covered in a protective coating (myelin)."
+      ]
+    },
+    {
+      "week": 19,
+      "model": "week-19.glb",
+      "stage": "Second trimester",
+      "length": "15.3 cm",
+      "weight": "240 g",
+      "milestones": [
+        "A waxy coat called vernix forms to protect the skin.",
+        "Senses of smell, taste, sight, hearing and touch continue to develop.",
+        "The anatomy scan is usually offered between about 18 and 22 weeks."
+      ]
+    },
+    {
+      "week": 20,
+      "model": "week-20.glb",
+      "stage": "Second trimester",
+      "length": "25.6 cm",
+      "weight": "300 g",
+      "milestones": [
+        "You are about halfway through the pregnancy.",
+        "The baby swallows and starts to build up its first stool (meconium).",
+        "Movements are often felt more clearly now."
+      ]
+    },
+    {
+      "week": 21,
+      "model": "week-21.glb",
+      "stage": "Second trimester",
+      "length": "26.7 cm",
+      "weight": "360 g",
+      "milestones": [
+        "Taste buds develop.",
+        "The baby has regular periods of sleep and activity.",
+        "Bone marrow begins making blood cells."
+      ]
+    },
+    {
+      "week": 22,
+      "model": "week-22.glb",
+      "stage": "Second trimester",
+      "length": "27.8 cm",
+      "weight": "430 g",
+      "milestones": [
+        "Eyebrows and eyelids are formed.",
+        "The sense of touch develops and the baby may explore its face.",
+        "The lungs are growing but cannot breathe air yet."
+      ]
+    },
+    {
+      "week": 23,
+      "model": "week-23.glb",
+      "stage": "Second trimester",
+      "length": "28.9 cm",
+      "weight": "501 g",
+      "milestones": [
+        "Hearing sharpens and the baby may respond to your voice.",
+        "The lungs practise breathing movements.",
+        "Fat keeps building up and the skin is still thin."
+      ]
+    },
+    {
+      "week": 24,
+      "model": "week-24.glb",
+      "stage": "Second trimester",
+      "length": "30 cm",
+      "weight": "600 g",
+      "milestones": [
+        "The lungs develop branches and start to make surfactant.",
+        "Taste, touch and hearing keep developing.",
+        "Babies born from about this week can sometimes survive with intensive care."
+      ]
+    },
+    {
+      "week": 25,
+      "model": "week-25.glb",
+      "stage": "Second trimester",
+      "length": "34.6 cm",
+      "weight": "660 g",
+      "milestones": [
+        "The nostrils open.",
+        "The baby reacts to sounds and touch with a startle reflex.",
+        "The spine and hair keep developing."
+      ]
+    },
+    {
+      "week": 26,
+      "model": "week-26.glb",
+      "stage": "Second trimester",
+      "length": "35.6 cm",
+      "weight": "760 g",
+      "milestones": [
+        "The eyes begin to open.",
+        "The baby practises breathing movements.",
+        "Brain waves for hearing and sight are developing."
+      ]
+    },
+    {
+      "week": 27,
+      "model": "week-27.glb",
+      "stage": "Second trimester",
+      "length": "36.6 cm",
+      "weight": "875 g",
+      "milestones": [
+        "The brain is very active.",
+        "Regular sleep and wake cycles are established.",
+        "The baby may have hiccups you can feel."
+      ]
+    },
+    {
+      "week": 28,
+      "model": "week-28.glb",
+      "stage": "Third trimester",
+      "length": "37.6 cm",
+      "weight": "1 kg",
+      "milestones": [
+        "The eyes can open and blink.",
+        "The brain develops its folds and grows quickly.",
+        "Weight gain speeds up as fat builds."
+      ]
+    },
+    {
+      "week": 29,
+      "model": "week-29.glb",
+      "stage": "Third trimester",
+      "length": "38.6 cm",
+      "weight": "1.15 kg",
+      "milestones": [
+        "The bones are fully formed but still soft.",
+        "Muscles and lungs keep maturing.",
+        "Kicks and rolls are strong and regular."
+      ]
+    },
+    {
+      "week": 30,
+      "model": "week-30.glb",
+      "stage": "Third trimester",
+      "length": "39.9 cm",
+      "weight": "1.32 kg",
+      "milestones": [
+        "The baby’s brain grows fast and gains more folds.",
+        "Bone marrow now makes red blood cells.",
+        "Layers of fat make the skin smoother."
+      ]
+    },
+    {
+      "week": 31,
+      "model": "week-31.glb",
+      "stage": "Third trimester",
+      "length": "41.1 cm",
+      "weight": "1.5 kg",
+      "milestones": [
+        "The baby can turn its head from side to side.",
+        "All five senses are working.",
+        "Lanugo begins to fall away."
+      ]
+    },
+    {
+      "week": 32,
+      "model": "week-32.glb",
+      "stage": "Third trimester",
+      "length": "42.4 cm",
+      "weight": "1.7 kg",
+      "milestones": [
+        "Toenails and fingernails are growing.",
+        "The baby practises breathing and swallowing.",
+        "Most babies settle head-down in the coming weeks."
+      ]
+    },
+    {
+      "week": 33,
+      "model": "week-33.glb",
+      "stage": "Third trimester",
+      "length": "43.7 cm",
+      "weight": "1.92 kg",
+      "milestones": [
+        "The immune system is developing.",
+        "The bones harden, except the skull, which stays soft for birth.",
+        "The pupils can react to light."
+      ]
+    },
+    {
+      "week": 34,
+      "model": "week-34.glb",
+      "stage": "Third trimester",
+      "length": "45 cm",
+      "weight": "2.15 kg",
+      "milestones": [
+        "The central nervous system and lungs keep maturing.",
+        "The vernix coat gets thicker.",
+        "Most babies are now head-down."
+      ]
+    },
+    {
+      "week": 35,
+      "model": "week-35.glb",
+      "stage": "Third trimester",
+      "length": "46.2 cm",
+      "weight": "2.38 kg",
+      "milestones": [
+        "The kidneys are fully developed.",
+        "The liver can process some waste.",
+        "Space is getting tight, so movements may feel different."
+      ]
+    },
+    {
+      "week": 36,
+      "model": "week-36.glb",
+      "stage": "Third trimester",
+      "length": "47.4 cm",
+      "weight": "2.62 kg",
+      "milestones": [
+        "The baby keeps gaining weight.",
+        "The lungs are nearly ready.",
+        "The head may move down into the pelvis, which can make breathing easier for you."
+      ]
+    },
+    {
+      "week": 37,
+      "model": "week-37.glb",
+      "stage": "Early term",
+      "length": "48.6 cm",
+      "weight": "2.86 kg",
+      "milestones": [
+        "The baby is considered early term.",
+        "The baby practises breathing, sucking and grasping.",
+        "Most organs are ready for life outside the womb."
+      ]
+    },
+    {
+      "week": 38,
+      "model": "week-38.glb",
+      "stage": "Early term",
+      "length": "49.8 cm",
+      "weight": "3.08 kg",
+      "milestones": [
+        "Organs are ready and the brain keeps developing.",
+        "Most lanugo has gone.",
+        "The baby is getting into position for birth."
+      ]
+    },
+    {
+      "week": 39,
+      "model": "week-39.glb",
+      "stage": "Full term",
+      "length": "50.7 cm",
+      "weight": "3.29 kg",
+      "milestones": [
+        "The baby is full term.",
+        "The brain and lungs keep maturing right up to birth.",
+        "The baby keeps building fat to help control body temperature after birth."
+      ]
+    },
+    {
+      "week": 40,
+      "model": "week-40.glb",
+      "stage": "Full term (due date)",
+      "length": "51.2 cm",
+      "weight": "3.46 kg",
+      "milestones": [
+        "This is the estimated due date.",
+        "Most babies arrive within two weeks before or after the due date.",
+        "Talk to your midwife or doctor about signs of labour and when to call."
+      ]
+    }
+  ]
+}
