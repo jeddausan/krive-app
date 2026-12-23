@@ -4,9 +4,10 @@
 const CACHE = 'krives-v2'
 const IMG = 'krives-img-v1'
 const DIGEST = 'krive-digest-v1'
-const DKEY = '/krive-app/app/__digest.json'
 const KEEP = [CACHE, IMG, DIGEST]
-const BASE = '/krive-app/app/'
+// Folder the service worker controls: /krive-app/app/ on the website.
+const BASE = new URL(self.registration.scope).pathname
+const DKEY = BASE + '__digest.json'
 const CORE = ['', 'food/search/', 'cravings/', 'meal-plans/', 'more/', 'splash.js', 'app-update.js', 'install-prompt.js']
 
 async function precache() {
@@ -19,7 +20,7 @@ async function precache() {
       const copy = res.clone()
       const html = await res.text()
       await cache.put(BASE + p, copy)
-      for (const m of html.matchAll(/\/krive-app\/app\/_next\/static\/[^"'\\\s)]+\.(?:js|css)/g)) assets.add(m[0])
+      for (const m of html.matchAll(new RegExp(BASE.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '_next/static/[^"\'\\\\\\s)]+\\.(?:js|css)', 'g'))) assets.add(m[0])
     } catch (e) { /* offline: skip */ }
   }))
   await Promise.all([...assets].map(async (u) => {

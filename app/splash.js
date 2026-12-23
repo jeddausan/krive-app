@@ -12,7 +12,9 @@
 
   var root = document.documentElement
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches
-  var BASE = '/krive-app/app/'
+  // Folder this script is served from: /krive-app/app/ on the website, / inside the Android app.
+  var BASE = '/'
+  try { BASE = new URL('.', document.currentScript.src).pathname } catch (e) {}
   var LOGO = BASE + 'logo-mark.png'
 
   var css =
