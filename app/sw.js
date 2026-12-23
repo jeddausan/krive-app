@@ -7,7 +7,7 @@ const DIGEST = 'krive-digest-v1'
 const DKEY = '/krive-app/app/__digest.json'
 const KEEP = [CACHE, IMG, DIGEST]
 const BASE = '/krive-app/app/'
-const CORE = ['', 'food/search/', 'cravings/', 'meal-plans/', 'more/', 'splash.js', 'app-update.js']
+const CORE = ['', 'food/search/', 'cravings/', 'meal-plans/', 'more/', 'splash.js', 'app-update.js', 'install-prompt.js']
 
 async function precache() {
   const cache = await caches.open(CACHE)
