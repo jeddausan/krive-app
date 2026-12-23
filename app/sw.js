@@ -7,7 +7,7 @@ const DIGEST = 'krive-digest-v1'
 const DKEY = '/krive-app/app/__digest.json'
 const KEEP = [CACHE, IMG, DIGEST]
 const BASE = '/krive-app/app/'
-const CORE = ['', 'food/search/', 'cravings/', 'meal-plans/', 'more/', 'splash.js']
+const CORE = ['', 'food/search/', 'cravings/', 'meal-plans/', 'more/', 'splash.js', 'app-update.js']
 
 async function precache() {
   const cache = await caches.open(CACHE)
@@ -56,6 +56,9 @@ self.addEventListener('fetch', (e) => {
 
   // Only handle our own files; let external APIs go straight to the network
   if (url.origin !== self.location.origin) return
+
+  // The in-app update check asks for the live page and must never get a saved copy.
+  if (url.searchParams.has('__krive_check')) return
 
   const isStatic = url.pathname.includes('/_next/static/') || /\.(png|jpg|svg|webp|woff2?|ico)$/.test(url.pathname)
   if (isStatic) {
